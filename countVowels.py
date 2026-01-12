@@ -1,0 +1,5 @@
+vowels = ('aeiou')
+statement = input('enter statement: ')
+vowel_count= sum(1 for char in statement.lower() if char in vowels)
+consonant_count = sum(1 for char in statement.lower()if char.isalpha() and char not in vowels)
+print(vowel_count,consonant_count)
